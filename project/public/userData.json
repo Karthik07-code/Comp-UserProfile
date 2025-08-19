@@ -1,0 +1,107 @@
+{
+  "personalInfo": {
+    "name": "Rohith",
+    "headline": "Full Stack Developer | React | Django | AWS",
+    "location": "Bengaluru, India",
+    "profilePictureUrl": "images/profile-pic.jpg",
+    "totalExperienceYears": 8
+  },
+  "summary": "A results-driven Full Stack Developer with 8+ years of experience in designing, developing, and managing complex web applications. Proficient in MERN and Django stacks with a strong passion for creating efficient, scalable, and user-friendly solutions. Seeking to leverage my skills to solve challenging problems and contribute to a growth-oriented team.",
+  "keyInfo": {
+    "currentJob": "Senior Software Engineer",
+    "currentCompany": "Innovatech Solutions Inc.",
+    "totalExperience": "8 Years 2 Months",
+    "currentLocation": "Bengaluru",
+    "preferredLocations": ["Bengaluru", "Pune", "Remote"],
+    "expectedSalary": "₹25 LPA (Negotiable)",
+    "noticePeriod": "1 Month"
+  },
+  "workExperience": [
+    {
+      "id": 1,
+      "company": "Innovatech Solutions Inc.",
+      "role": "Senior Software Engineer",
+      "duration": "Jan 2022 – Present",
+      "description": "Led the development of a high-traffic e-commerce platform using React and Node.js. Architected and implemented microservices, resulting in a 30% improvement in performance. Mentored junior developers and conducted code reviews."
+    },
+    {
+      "id": 2,
+      "company": "Digital Horizons",
+      "role": "Software Developer",
+      "duration": "Jun 2019 – Dec 2021",
+      "description": "Developed and maintained features for a SaaS product using Python and Django. Worked in an Agile team to deliver features on a bi-weekly sprint cycle. Improved database query performance by 40% through optimization."
+    },
+    {
+      "id": 3,
+      "company": "Tech Pioneers",
+      "role": "Junior Developer",
+      "duration": "May 2017 – May 2019",
+      "description": "Contributed to building client-facing websites using HTML, CSS, and JavaScript. Gained foundational experience in version control with Git and backend development with PHP."
+    }
+  ],
+  "education": [
+    {
+      "id": 1,
+      "degree": "Master of Computer Applications",
+      "institution": "University of Delhi",
+      "year": 2017,
+      "score": "8.8 CGPA"
+    },
+    {
+      "id": 2,
+      "degree": "Bachelor of Science in Computer Science",
+      "institution": "St. Stephen's College",
+      "year": 2015,
+      "score": "85%"
+    }
+  ],
+  "skills": [
+    { "id": 1, "name": "React.js", "level": "Expert" },
+    { "id": 2, "name": "Python ", "level": "Intermediate" },
+    { "id": 3, "name": "JavaScript ", "level": "Expert" },
+    { "id": 4, "name": "AWS", "level": "Beginner" },
+    { "id": 5, "name": "My SQL", "level": "Intermediate" },
+    { "id": 6, "name": "Django", "level": "Expert" }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "name": "Real-time Collaborative Editor",
+      "description": "A web-based collaborative code editor similar to Google Docs, built with WebSockets, React, and Node.js, allowing multiple users to edit and see changes in real-time.",
+      "techStack": ["React", "Node.js", "Socket.IO", "Monaco Editor"],
+      "link": "https://github.com/priya-sharma/collab-editor"
+    },
+    {
+      "id": 2,
+      "name": "Cloud Expense Tracker",
+      "description": "A serverless application on AWS to track and visualize cloud spending across different services. Features automated report generation and budget alerts.",
+      "techStack": ["AWS Lambda", "API Gateway", "DynamoDB", "React"],
+      "link": "https://github.com/priya-sharma/cloud-tracker"
+    }
+  ],
+  "certifications": [
+    {
+      "id": 1,
+      "name": "AWS Certified Developer - Associate",
+      "authority": "Amazon Web Services",
+      "date": "Aug 2023"
+    },
+    {
+      "id": 2,
+      "name": "Meta FullStack Development Certification",
+      "authority": "Meta",
+      "date": "Mar 2022"
+    }
+  ],
+  "resume": {
+    "fileName": "Priya_Sharma_Resume_2025.pdf",
+    "lastUpdated": "2025-08-15T10:30:00Z"
+  },
+  "jobPreferences": {
+    "jobType": ["Full-time", "Remote"],
+    "industry": ["IT-Software", "E-commerce", "Fintech"],
+    "role": ["Full Stack Developer", "Backend Developer", "Cloud Architect"],
+    "preferredLocations": ["Bengaluru", "Pune", "Hyderabad", "Remote"],
+    "expectedSalaryRange": "₹32 - 40 LPA"
+  }
+}
